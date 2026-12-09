@@ -1,0 +1,29 @@
+# Competition data are large and distributed separately.
+/data/
+
+# Local model checkpoints, caches, and generated experiment artifacts.
+/artifacts/
+/archive/
+*.pt
+*.pth
+*.joblib
+*.npz
+*.log
+*.egg-info/
+/build/
+/dist/
+submission_*.csv
+
+# Python and environment files.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Editor/OS files.
+.DS_Store
+.vscode/
+.idea/
