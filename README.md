@@ -9,7 +9,7 @@ Image-to-scalar regression for the course competition. Given one 256×256 graysc
 - **Submission:** [`submission.csv`](submission.csv), 10,993 rows in the competition template order.
 - **Submission SHA-256:** `bde2da24927d4c1bed09aa1b496c2881206bbd78a2ff8f947b611aa61d12f5bf`.
 
-The ResNet ensemble scored `0.22` on the public leaderboard. The selected ConvNeXt submission scored `0.21`.
+The selected ConvNeXt submission scored `0.21`.
 
 ## Repository layout
 
